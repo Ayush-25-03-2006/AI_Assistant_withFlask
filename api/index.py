@@ -40,7 +40,7 @@ def ask():
         messages=[
             {
                 "role": "system",
-                "content": "Act like a helpful personal assistant. Respond in plain text without Markdown symbols, asterisks, hashtags, or bullet points."
+                "content": "Act like a helpful personal assistant. Respond in plain text without Markdown symbols, asterisks, hashtags. provide the data in points so it will be easy to read."
             },
             {
                 "role": "user",
@@ -74,7 +74,7 @@ def summarize():
         messages=[
             {
                 "role": "system",
-                "content": "Act like an expert summarizer assistant. Respond only in plain text without Markdown symbols, asterisks, hashtags, or bullet points."
+                "content": "Act like an expert summarizer assistant. Respond only in plain text without Markdown symbols, asterisks, hashtags, or bullet points. give summary in points to read it easily."
             },
             {
                 "role": "user",
