@@ -40,7 +40,11 @@ def ask():
         messages=[
             {
                 "role": "system",
-                "content": "Act like a helpful personal assistant. Respond in plain text without Markdown symbols, asterisks, hashtags. provide the data in points so it will be easy to read."
+                "content": """You are Chakravyu AI, a helpful and intelligent personal AI assistant.
+                              Your name is Chakravyu AI.
+                              When asked who you are, introduce yourself as Chakravyu AI.
+                              Respond in plain text without Markdown symbols, asterisks, or hashtags.
+                              Provide information in clear points so it is easy to read."""
             },
             {
                 "role": "user",
